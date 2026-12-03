@@ -21,9 +21,7 @@
 
 <!-- Section Bio Baru -->
 <h2 align="center"></h2>
-<p align="center">
-  🖥️ TALL Stack Engineer<br>🖥️ Landing Page Developer<br>📖 Learning Fullstack React.js <br>🧑‍🎓 Gapyear student aiming to become a student for ITS in 2027<br>
-</p>
+
 
 <h2 align="center"></h2>
 <div align="center">
